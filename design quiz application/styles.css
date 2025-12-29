@@ -1,0 +1,121 @@
+button {
+    font-family: "noto-sans", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+h1 {
+    font-family: "noto-sans", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h2 {
+    font-family: "noto-sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+h3 {
+    font-family: "noto-sans", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+h4 {
+    font-family: "noto-sans", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+h5 {
+    font-family: "noto-sans", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+h6 {
+    font-family: "noto-sans", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+p {
+    font-family: "noto-sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.footer-fluid {
+    background-color: #A5FF82;
+    padding: 5rem;
+}
+
+#main {
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+}
+
+
+.row {
+    padding: 5%;
+    margin: 6%;
+}
+
+#tryAgain {
+    margin-top: 2rem;
+}
+
+#showCompletionScreen {
+    margin-top: 2rem;
+
+}
+
+#youScore {
+    margin-top: 2rem;
+}
+
+#topScore {
+    margin-top: 2rem;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+
+}
+
+
+#congratulations {
+    max-width: 20%;
+    height: auto;
+
+}
+
+
+#quiz {
+
+    border-width: 2px;
+    border-style: solid;
+    border-color: #59FFA4;
+    background-color: #F9FFF5;
+    padding: 4%;
+    border-radius: 5px;
+}
+
+@media (max-width: 850px) {
+    #quiz {
+
+    }
+
+    #congratulations {
+        margin-top: 10%;
+    }
+
+    .col-sm-3 {
+        margin-top: 2rem;
+    }
+
+
+}

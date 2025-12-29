@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="EN">
+<head>
+    <title>Design Quiz Application</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://use.typekit.net/isn4buu.css">
+</head>
+<body>
+<div class="container" id="main">
+
+    <div class="container">
+        <img src="logo-01.png" class="img-fluid rounded" alt="placeholder image"/>
+    </div>
+    <h1>Quick Design Quiz</h1>
+    <h2>A JavaScript Prototype</h2>
+
+    <div id="js-for-quiz"></div>
+    <h3 class="lead">Do you want to test your design knowledge quickly in small pieces? Try this quiz prototype.</h3>
+    <h3 class="lead">A short quiz allows one to test knowledge in small pieces.</h3>
+    <div id="quiz" class="rounded-top rounded-bottom rounded-left rounded-right container-fluid">
+        <button onclick="startQuiz()" id="startQuizButton" class="btn btn-primary">Start Quiz</button>
+        <div id="showQuestionDivOnClick">
+            <div id="progress">
+                <h3></h3>
+            </div>
+            <h1 id="question"></h1>
+            <div class="row align-items-center justify-content-center">
+                <div class="col-sm-3 justify-content-center">
+                    <button id="q1" class="btn btn-primary" onclick="checkScore(this)"></button>
+                </div>
+                <div class="col-sm-3 justify-content-center">
+                    <button id="q2" class="btn btn-primary" onclick="checkScore(this)"></button>
+                </div>
+                <div class="col-sm-3 justify-content-center">
+                    <button id="q3" class="btn btn-primary" onclick="checkScore(this)"></button>
+                </div>
+                <div class="col-sm-3 justify-content-center">
+                    <button onclick="nextQuiz()" class="btn btn-primary" id="nextQuizButton">Next Quiz Item</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="yoursVersusCorrect">
+            <div id="colorIndicator">
+                <h2 id="yours"></h2>
+                <h2 id="correct"></h2>
+            </div>
+
+        </div>
+
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <h4 id="showCompletionScreen"></h4>
+                <div class="col-sm-6">
+                    <h4 id="grade"></h4>
+                    <p id="youScore"></p>
+                    <p id="topScore"></p>
+                </div>
+                <div class="col-6">
+                    <img src="congratulations.png" id="congratulations" class="img-fluid"
+                         alt="congratulations confetti image"/>
+                </div>
+            </div>
+        </div>
+        <button id="tryAgain" class="btn btn-primary" onclick="tryAgain()"></button>
+    </div>
+
+
+</div>
+
+<footer class="footer-fluid">
+    <div class="container">
+        <p>Copyright 2025. Quiz application, made in HTML, CSS, Jquery, and JavaScript. Styled with Bootstrap and
+            CSS.</p>
+    </div>
+
+    <div class="container">
+        <img src="logo-01.png" class="img-fluid rounded" alt="placeholder image" id="placeholder"/>
+    </div>
+</footer>
+</body>
+</html>
